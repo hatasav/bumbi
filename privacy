@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bumbi — Privacy Policy</title>
+<style>
+:root {
+  --ink: #3E3A39;
+  --mint: #A7E0D0;
+  --mint-deep: #8FD4BC;
+  --cream: #FDF8EF;
+  --shadow: rgba(62,58,57,.08);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Helvetica Neue", system-ui, sans-serif;
+  padding: 36px 20px 80px;
+}
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 24px;
+  padding: 40px 36px;
+  box-shadow: 0 4px 14px var(--shadow);
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.logo {
+  width: 64px; height: 64px;
+  border-radius: 16px;
+  background: var(--mint);
+  display: grid;
+  place-items: center;
+  font-size: 36px;
+}
+h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: -.02em;
+}
+.subtle { color: rgba(62,58,57,.6); font-size: 14px; margin-top: 4px; }
+h2 {
+  font-size: 21px;
+  font-weight: 700;
+  margin-top: 32px;
+  margin-bottom: 10px;
+  letter-spacing: -.01em;
+}
+p, li { font-size: 17px; }
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+.summary {
+  background: var(--cream);
+  border-radius: 16px;
+  padding: 20px 24px;
+  margin: 20px 0 0;
+}
+.summary ul { list-style: none; padding: 0; margin: 0; }
+.summary li { display: flex; align-items: flex-start; gap: 10px; margin: 8px 0; }
+.summary li::before {
+  content: "✓";
+  color: var(--mint-deep);
+  font-weight: 800;
+  flex-shrink: 0;
+}
+strong { font-weight: 700; }
+a { color: var(--mint-deep); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+  background: var(--cream);
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 14px;
+}
+footer { text-align: center; color: rgba(62,58,57,.5); font-size: 13px; margin-top: 40px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="logo">🌱</div>
+  <div>
+    <h1>Bumbi Privacy Policy</h1>
+    <div class="subtle">Last updated: 2026-06-12</div>
+  </div>
+</header>
+
+<p>Bumbi is an early-learning iOS app designed for children aged 2–8.
+We have built Bumbi so that no personal information ever leaves the
+device. This policy describes — in plain terms — exactly what that
+means.</p>
+
+<div class="summary">
+<ul>
+  <li><strong>We do not collect personal information.</strong></li>
+  <li><strong>We do not show ads.</strong></li>
+  <li><strong>We do not include analytics, tracking, or third-party SDKs.</strong></li>
+  <li><strong>The app works fully offline.</strong> It makes no network requests.</li>
+  <li><strong>Nothing about your child is sent anywhere.</strong></li>
+</ul>
+</div>
+
+<h2>What is stored on the device</h2>
+<p>To remember which level you picked and which stickers your child has
+earned, Bumbi saves a small amount of game state to the device's
+<code>UserDefaults</code>:</p>
+<ul>
+  <li>A flag that the introduction was completed.</li>
+  <li>The chosen difficulty level (Sprout, Bud, or Bloom).</li>
+  <li>The voice the parent picked for Bumbi.</li>
+  <li>A list of earned sticker emoji.</li>
+  <li>A count of completed game rounds per category.</li>
+</ul>
+<p>That is all. None of this is transmitted off the device. None of it
+identifies your child. Deleting the app removes it entirely.</p>
+
+<h2>What is <em>not</em> collected</h2>
+<ul>
+  <li>No name, email, phone number, photos, contacts, location, or microphone data.</li>
+  <li>No advertising identifiers.</li>
+  <li>No usage analytics or telemetry.</li>
+  <li>No crash reports.</li>
+  <li>No data of any kind sent to any server.</li>
+</ul>
+
+<h2>Third-party services at runtime</h2>
+<p>Bumbi does not use any third-party services, SDKs, or libraries at
+runtime. The app makes zero network requests.</p>
+
+<h2>Voice</h2>
+<p>Bumbi's voice clips are short audio files bundled inside the app and
+played by Apple's built-in audio framework. The clips were generated
+once during development with an open-source on-device speech model
+(Kokoro-82M, Apache 2.0) and shipped as ordinary <code>.m4a</code> files. For any
+phrase not yet bundled, Apple's built-in <code>AVSpeechSynthesizer</code> produces
+the audio locally on the device. <strong>No audio is ever recorded,
+transmitted, or stored about your child.</strong></p>
+
+<h2>Children</h2>
+<p>Bumbi is designed for children. Because we collect no information at
+all, the protections required by COPPA and GDPR-K are inherent in the
+product: there is nothing to protect because nothing is collected.</p>
+
+<h2>Parental gate</h2>
+<p>A math question gated behind English-word numerals (e.g. "What is seven
+times eight?") guards the only grown-up area in the app — the parents
+dashboard. This prevents young children from accessing settings.</p>
+
+<h2>Changes to this policy</h2>
+<p>We will post any future changes here and update the "Last updated" date.
+Because we do not collect contact information, we cannot notify you
+directly — please check back if you want to confirm current practices.</p>
+
+<h2>Contact</h2>
+<p>If you have questions about this policy, please email
+<a href="mailto:htariksavas@gmail.com">htariksavas@gmail.com</a>.</p>
+
+<footer>© 2026 Bumbi</footer>
+</main>
+</body>
+</html>
